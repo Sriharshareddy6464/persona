@@ -7,7 +7,7 @@ from src.services.embedding_service import (
     generate_batch_embeddings
 )
 from src.services.vector_service import store_chunks
-from src.core.session_store import set_active_resume
+from src.core.session_store import set_resume
 
 import os
 
@@ -139,7 +139,7 @@ async def upload_pdf(
 
         # V2 session memory
 
-        set_active_resume(
+        set_resume(
 
             filename.lower().strip()
 
